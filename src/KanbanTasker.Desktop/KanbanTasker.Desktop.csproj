@@ -26,14 +26,14 @@
     <ProjectPriIndexName>$(KanbanIdentity)</ProjectPriIndexName>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.5.1" />
-    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.28000.2705" />
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.7.0" />
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.28000.2957" />
     <ProjectReference Include="..\KanbanTasker.Core\KanbanTasker.Core.csproj" />
     <Content Include="Assets\*" CopyToOutputDirectory="PreserveNewest" />
     <EmbeddedResource Include="$(KanbanSigningCertificatePath)" LogicalName="KanbanTasker.PublisherCertificate" Condition="'$(KanbanSigningCertificatePath)' != ''" />
     <Compile Include="..\Shared\UpdateFiles.cs" Link="Updates\UpdateFiles.cs" />
     <Compile Include="..\Shared\WindowsSignature.cs" Link="Updates\WindowsSignature.cs" />
-    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.12" />
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="11.0.0" />
     <Compile Include="..\Shared\AppDistribution.cs" Link="Distribution\AppDistribution.cs" />
   </ItemGroup>
   <Import Project="..\Shared\Localization\Localization.projitems" />
